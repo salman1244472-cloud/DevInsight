@@ -1,0 +1,32 @@
+[
+    {
+        "issue_id": "101",
+        "title": "Login page not working",
+        "priority": "High",
+        "status": "Open"
+    },
+    {
+        "issue_id": "102",
+        "title": "Database connection error",
+        "priority": "High",
+        "status": "In Progress"
+    },
+    {
+        "issue_id": "103",
+        "title": "Fix homepage layout",
+        "priority": "Medium",
+        "status": "Open"
+    },
+    {
+        "issue_id": "104",
+        "title": "Update user profile design",
+        "priority": "Low",
+        "status": "Closed"
+    },
+    {
+        "issue_id": "105",
+        "title": "Password reset feature not working",
+        "priority": "Medium",
+        "status": "Open"
+    }
+]
