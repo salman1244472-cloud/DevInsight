@@ -17,7 +17,7 @@ The system allows users to:
 
 - Python 3
 - JSON
-- Object-Oriented Programming
+- Object-Oriented Programming (OOP)
 - Python unittest
 
 ### 3. Project Structure
@@ -25,47 +25,58 @@ The system allows users to:
 ```text
 DevInsight/
 │
-
-│
-├── README├── week1/
+├── week1/
 │   ├── __init__.py
 │   ├── main.py
 │   ├── issue.py
 │   ├── issue_manager.py
 │   ├── sample_data.json
-│   └── test_issue.py.md
-└── requirements.txt
+│   └── test_issue.py
+│
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
+
 ### 4. Setup Instructions
 
 1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Create a virtual environment:
+2. Clone or download the project.
+3. Open the project folder in VS Code.
+4. Create a virtual environment:
 
-   python -m venv venv
+```bash
+python -m venv venv
+```
 
-4. Activate the virtual environment.
+5. Activate the virtual environment.
 
 ### 5. How to Run
 
-Run the application using:
+Run the application from the project root directory:
 
+```bash
 python -m week1.main
+```
 
 ### 6. How to Run Tests
 
 Run the unit tests using:
 
+```bash
 python -m unittest week1.test_issue -v
+```
 
 ### 7. Testing
 
-The project includes unit tests for:
+The project includes eight unit tests:
 
 - Empty issue ID.
 - Empty issue title.
 - Invalid priority.
 - Invalid status.
 - Duplicate issue ID.
+- Title containing only spaces.
 - Searching with no results.
 - Empty issue summary.
 
@@ -81,6 +92,12 @@ Where n represents the number of issues.
 
 The project uses fictional issue records stored in sample_data.json.
 
-### 10. Conclusion
+### 10. GitHub Repository
+
+Repository URL:
+
+https://github.com/salman1244472-cloud/DevInsight
+
+### 11. Conclusion
 
 Week 1 provides the basic Python issue-processing functionality for DevInsight AI Lite.
