@@ -101,3 +101,13 @@ https://github.com/salman1244472-cloud/DevInsight
 ### 11. Conclusion
 
 Week 1 provides the basic Python issue-processing functionality for DevInsight AI Lite.
+
+
+## 12. Individual Contribution
+
+This project was completed individually.
+
+1. Project development and implementation.
+2. Testing and debugging.
+3. Documentation and README preparation.
+4. GitHub repository management.
