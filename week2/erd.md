@@ -1,3 +1,4 @@
+```mermaid
 erDiagram
     USER ||--o{ ISSUE : creates
     CATEGORY ||--o{ ISSUE : classifies
@@ -32,3 +33,4 @@ erDiagram
         int suggested_issue_id FK
         float similarity_score
     }
+    ```

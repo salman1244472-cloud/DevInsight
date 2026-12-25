@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
     subgraph Browser["Browser"]
         User([User])
@@ -30,3 +31,4 @@ flowchart LR
     DD -->|"Similar Issues"| IM
     IM --> API
     API -->|"Response"| UI
+    ```
