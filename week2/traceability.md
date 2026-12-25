@@ -11,7 +11,7 @@
 | FR-07 | Automatic Classification | ML Classifier | T07 |
 | FR-08 | Duplicate Suggestions | Duplicate Detection | T08 |
 | NFR-01 | Performance | API Performance | T05 |
-| NFR-02 | Security | Input Validation | T02, T05 |
+| NFR-02 | Security | Input Validation and Data Protection | T02, T05, T10 |
 | NFR-03 | Usability | Web Interface | T09 |
 | NFR-04 | Reliability | Testing and Error Handling | T05, T10 |
 | NFR-05 | Maintainability | Modular Code Structure | T05 |
