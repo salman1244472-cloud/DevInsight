@@ -2,6 +2,11 @@
 
 ## Week 1 - Python Issue Processing Utility
 
+## Student Information
+
+- Student Name: Salman Mohammad Abu Mmousa
+- GitHub Username: salman1244472-cloud
+
 ### 1. Project Description
 
 DevInsight AI Lite is a Python-based issue management utility.
