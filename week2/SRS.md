@@ -62,16 +62,16 @@ DevInsight AI Lite is a standalone web application consisting of a frontend inte
 ### 3. Functional Requirements
 
 #### FR-01: Create Issue
-The system shall allow users to create new software issues.
+The system shall allow Reporters to create new software issues.
 
 #### FR-02: View Issues
 The system shall allow users to view all recorded issues.
 
 #### FR-03: Update Issues
-The system shall allow users to update issue information.
+The system shall allow Reviewers to update existing issue information.
 
 #### FR-04: Manage Issue Status
-The system shall allow users to change issue status.
+The system shall allow Reviewers to change issue status.
 
 #### FR-05: Search Issues
 The system shall allow users to search for issues.
