@@ -13,14 +13,13 @@
 | T09 | Develop Web User Interface | High | Individual Student | Planned |
 | T10 | Perform Unit and API Testing | High | Individual Student | Planned |
 
-## Acceptance Criteria
 
 ## Acceptance Criteria
 
 - T01: Database tables, primary keys, foreign keys, and relationships are documented.
-- T02: Valid issues can be created, and submissions with missing required fields are rejected.
+- T02: Reporters can create valid issues, and submissions with missing required fields are rejected
 - T03: Saved issues can be displayed with their title, priority, category, and status.
-- T04: Existing issues can be updated, and their status changes are saved and displayed.
+- T04: Reviewers can update existing issues and change their status. The changes are saved and displayed.
 - T05: API endpoints return appropriate success and error responses.
 - T06: Users can search issues by keywords and filter them by category, priority, or status.
 - T07: The machine learning model returns a predicted category for a valid issue description.
