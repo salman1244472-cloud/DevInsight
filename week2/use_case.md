@@ -24,4 +24,3 @@ flowchart LR
     Reviewer --> UC6
     Reviewer --> UC7
     Reviewer --> UC8
-    ```
