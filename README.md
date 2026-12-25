@@ -116,3 +116,16 @@ This project was completed individually.
 2. Testing and debugging.
 3. Documentation and README preparation.
 4. GitHub repository management.
+
+## Week 2 - Requirements and System Design
+
+Week 2 documentation includes:
+
+- Software Requirements Specification (SRS).
+- Product Backlog and Acceptance Criteria.
+- Use Case Diagram.
+- Entity Relationship Diagram (ERD).
+- System Architecture Diagram.
+- Requirements Traceability Matrix.
+
+[View Week 2 Documentation](week2/)
