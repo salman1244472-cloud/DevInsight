@@ -33,4 +33,3 @@ erDiagram
         int suggested_issue_id FK
         float similarity_score
     }
-    ```
