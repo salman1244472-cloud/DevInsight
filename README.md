@@ -133,3 +133,5 @@ Week 2 documentation includes:
 ## GitHub Project Board
 
 [View DevInsight AI Lite Development Board](https://github.com/users/salman1244472-cloud/projects/1)
+
+[GitHub Repository](https://github.com/salman1244472-cloud/DevInsight)
