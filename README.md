@@ -135,3 +135,59 @@ Week 2 documentation includes:
 [View DevInsight AI Lite Development Board](https://github.com/users/salman1244472-cloud/projects/1)
 
 [GitHub Repository](https://github.com/salman1244472-cloud/DevInsight)
+
+## Week 3 - Backend API Development
+
+### 1. Project Description
+
+Week 3 focuses on developing the backend API for DevInsight AI Lite.
+
+The system uses FastAPI and SQLAlchemy to manage issues and store data in a relational database.
+
+### 2. Technologies Used
+
+- Python 3
+- FastAPI
+- Uvicorn
+- SQLAlchemy
+- Pydantic
+- SQLite
+
+### 3. Database
+
+The project uses SQLite as its local relational database.
+
+The database includes the following entities:
+
+- User
+- Category
+- Issue
+
+### 4. API Features
+
+The API supports the following operations:
+
+- Create a new issue.
+- View all issues.
+- View a specific issue by ID.
+- Update an existing issue.
+- Delete an issue.
+- Validate user and category relationships.
+- Validate issue data and handle errors.
+
+### 5. API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | /issues/ | Create an issue |
+| GET | /issues/ | Get all issues |
+| GET | /issues/{issue_id} | Get an issue by ID |
+| PUT | /issues/{issue_id} | Update an issue |
+| DELETE | /issues/{issue_id} | Delete an issue |
+
+### 6. Setup Instructions
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
