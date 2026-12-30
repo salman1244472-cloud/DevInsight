@@ -191,3 +191,92 @@ Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+### 7. Database Initialization
+
+The SQLite database is initialized automatically when the application starts.
+
+The application creates the required tables using SQLAlchemy.
+
+A default demo user is also created:
+
+- User ID: 1
+- Username: Demo User
+- Email: demo@devinsight.local
+
+The database file is stored locally as `devinsight.db`.
+
+### 8. How to Run the API
+
+Run the following command from the project root directory:
+
+```bash
+python -m uvicorn week3.main:app --reload
+```
+
+The API will be available at:
+
+```text
+http://127.0.0.1:8000
+```
+
+### 9. API Documentation
+
+Interactive API documentation is available through Swagger UI:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+Swagger UI allows users to test all available API endpoints.
+
+### 10. Sample API Requests
+
+**Create an Issue (POST /issues/)**
+
+```json
+{
+  "user_id": 1,
+  "title": "Login page error",
+  "description": "Users cannot log in",
+  "priority": "High",
+  "status": "Open",
+  "category_id": null
+}
+```
+
+**Update an Issue (PUT /issues/{issue_id})**
+
+```json
+{
+  "status": "Closed"
+}
+```
+
+### 11. Validation and Error Handling
+
+The API validates incoming data using Pydantic.
+
+Examples of handled responses:
+
+- 200: Successful request.
+- 400: Invalid user or category relationship.
+- 404: Issue not found.
+- 422: Request validation error.
+- 500: Internal database error.
+
+### 12. Week 3 Source Code
+
+[View Week 3 Backend Source Code](week3/)
+
+### 13. Individual Contribution
+
+The Week 3 backend was implemented individually, including:
+
+1. Database models and relationships.
+2. FastAPI endpoint development.
+3. Pydantic request validation.
+4. CRUD operations.
+5. API testing and debugging.
+6. Documentation and GitHub updates.
