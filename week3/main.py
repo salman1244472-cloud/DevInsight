@@ -141,20 +141,21 @@ def update_issue(
 
         update_data = issue_data.model_dump(exclude_unset=True)
 
-# Check category if it is being updated
-if "category_id" in update_data and update_data["category_id"] is not None:
-    category = db.query(models.Category).filter(
-        models.Category.category_id == update_data["category_id"]
-    ).first()
+        # Check category if it is being updated
+        if "category_id" in update_data and update_data["category_id"] is not None:
+            category = db.query(models.Category).filter(
+                models.Category.category_id == update_data["category_id"]
+            ).first()
 
-    if category is None:
-        raise HTTPException(
-            status_code=400,
-            detail="Category does not exist"
-        )
+            if category is None:
+                raise HTTPException(
+                    status_code=400,
+                    detail="Category does not exist"
+                )
 
-for key, value in update_data.items():
-    setattr(issue, key, value)
+        # Apply updates
+        for key, value in update_data.items():
+            setattr(issue, key, value)
 
         db.commit()
         db.refresh(issue)
