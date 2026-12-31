@@ -1,0 +1,38 @@
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+}
+
+.btn {
+    border-radius: 7px;
+}
+
+.table {
+    background-color: white;
+    border-radius: 8px;
+}
+
+footer {
+    margin-top: 30px;
+}

@@ -280,3 +280,37 @@ The Week 3 backend was implemented individually, including:
 4. CRUD operations.
 5. API testing and debugging.
 6. Documentation and GitHub updates.
+
+---
+
+14. Week 4 - Full-Stack Web Application
+
+The Week 4 implementation connects the frontend interface with the existing FastAPI backend and SQLite database.
+
+Implemented Features:
+
+1. Responsive web interface using HTML, CSS, and Bootstrap.
+2. Shared page layout using Jinja2 templates.
+3. Issue creation through a web form.
+4. Issue editing and status updates.
+5. Issue search and status filtering.
+6. Server-side input validation and error handling.
+7. Success and error messages for user feedback.
+8. JavaScript integration.
+
+Project Structure:
+
+- "week4/main.py" - Web application routes.
+- "week4/templates/" - HTML templates.
+- "week4/static/css/style.css" - Custom styling.
+- "week4/static/js/app.js" - JavaScript functionality.
+
+Evidence Screenshots:
+
+- "home_page.png"
+- "issues_list.png"
+- "create_issue.png"
+
+Individual Contribution:
+
+The Week 4 frontend and backend integration were implemented individually, including page development, form handling, issue management, search, filtering, validation, and testing. 
