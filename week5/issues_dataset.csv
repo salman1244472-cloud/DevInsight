@@ -1,0 +1,81 @@
+issue_text,category
+"User cannot login with correct password",Authentication
+"Password reset email is not received",Authentication
+"Login session expires unexpectedly",Authentication
+"User authentication fails after registration",Authentication
+"Invalid credentials error appears for valid user",Authentication
+"Account verification link does not work",Authentication
+"Database connection fails during startup",Database
+"Unable to save user information",Database
+"SQL query returns incorrect results",Database
+"Database records are not updated",Database
+"Foreign key constraint causes an error",Database
+"Database migration fails during deployment",Database
+"Homepage layout is broken on mobile",UI_UX
+"Submit button is not visible",UI_UX
+"Text overlaps with navigation menu",UI_UX
+"Images are displayed incorrectly",UI_UX
+"Form fields have incorrect alignment",UI_UX
+"Dashboard colors are difficult to read",UI_UX
+"Application takes too long to load",Performance
+"Search results appear very slowly",Performance
+"Dashboard response time is too high",Performance
+"Page freezes when loading large data",Performance
+"Application consumes too much memory",Performance
+"API response becomes slow under heavy load",Performance
+"API returns an unexpected status code",API
+"Create issue endpoint returns an error",API
+"Update request is rejected by the server",API
+"API response is missing required fields",API
+"Delete issue endpoint does not work",API
+"Invalid request body causes server error",API
+"API authentication token is rejected",API
+"Get issues endpoint returns incomplete data",API
+"API documentation shows incorrect parameters",API
+"Request validation returns unexpected response",API
+"API endpoint does not handle missing records",API
+"Server returns an incorrect JSON response",API
+"API request timeout occurs unexpectedly",API
+"Create user endpoint fails validation",API
+"API returns duplicate issue records",API
+"Issue status endpoint returns an error",API
+"User receives an error when entering the correct username","Authentication"
+"Login page rejects valid account credentials","Authentication"
+"User cannot log out from the application","Authentication"
+"Two-factor verification code is not accepted","Authentication"
+"User account remains locked after password reset","Authentication"
+"Registration fails when using a valid email","Authentication"
+"Session is lost after refreshing the page","Authentication"
+"User cannot access a protected account","Authentication"
+"Password change request is not processed","Authentication"
+"Authentication service fails intermittently","Authentication"
+"Database connection is lost during user registration","Database"
+"New records are saved with incorrect values","Database"
+"Database query takes too long to complete","Database"
+"Application cannot retrieve stored user records","Database"
+"Database table is missing a required column","Database"
+"Changes disappear after restarting the application","Database"
+"Database transaction fails unexpectedly","Database"
+"Unable to delete an existing database record","Database"
+"Database connection pool reaches its limit","Database"
+"Application reports an error when reading database records","Database"
+"Navigation menu does not open on small screens","UI_UX"
+"Text is cut off on the issue details page","UI_UX"
+"Create issue form does not display validation messages","UI_UX"
+"Buttons are overlapping on the dashboard","UI_UX"
+"Page content is not centered correctly","UI_UX"
+"Table columns are difficult to read on mobile","UI_UX"
+"Error messages are displayed in the wrong position","UI_UX"
+"Dashboard icons are missing","UI_UX"
+"Page layout breaks when browser window is resized","UI_UX"
+"Dropdown menu is not displayed correctly","UI_UX"
+"Application becomes slow when many issues are displayed","Performance"
+"Loading the dashboard takes several seconds","Performance"
+"Filtering issues causes a long delay","Performance"
+"Large reports take too much time to process","Performance"
+"Application response time increases during peak usage","Performance"
+"Searching through records is very slow","Performance"
+"Memory usage increases after repeated requests","Performance"
+"Issue list takes too long to refresh","Performance"
+"Application startup time is unusually high","Performance"
+"Multiple requests cause slow page loading","Performance"

@@ -331,3 +331,52 @@ GitHub: "Week 4 - Full-Stack Web Application" (week4/)
 Individual Contribution:
 
 The Week 4 frontend and backend integration were implemented individually, including page development, form handling, issue management, search, filtering, validation, and testing. 
+
+---
+
+### 15. Week 5 - Applied Machine Learning
+
+**Objective:**
+Train a machine learning model to automatically predict software issue categories from issue descriptions.
+
+**Dataset:**
+- 80 fictional issue reports.
+- 5 categories: Authentication, Database, UI_UX, Performance, and API.
+- 16 reports per category.
+- No missing or duplicate records.
+
+**Machine Learning Approach:**
+- TF-IDF for text feature extraction.
+- Logistic Regression classifier.
+- Majority-Class Baseline for comparison.
+- Stratified 80/20 train-test split.
+- Random state: 42.
+
+**Evaluation Results:**
+
+| Metric | Baseline | Trained Model |
+|---|---:|---:|
+| Accuracy | 18.75% | 87.50% |
+| Precision | 3.75% | 92.00% |
+| Recall | 20.00% | 90.00% |
+| F1-score | 6.32% | 88.33% |
+
+**Files:**
+- `week5/issues_dataset.csv`
+- `week5/label_rules.md`
+- `week5/inspect_data.py`
+- `week5/train_model.py`
+- `week5/model_evaluation.md`
+- `week5/issue_classifier.joblib`
+
+**Run Instructions:**
+
+```bash
+python -m pip install -r requirements.txt
+python week5/inspect_data.py
+python week5/train_model.py
+```
+
+**Individual Contribution:**
+
+Prepared the fictional dataset, implemented data inspection, developed the TF-IDF and Logistic Regression pipeline, compared it with a baseline classifier, evaluated the results, analyzed classification errors, and saved the trained model.
