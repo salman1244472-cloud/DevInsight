@@ -311,6 +311,23 @@ Evidence Screenshots:
 - "issues_list.png"
 - "create_issue.png"
 
+How to Run Week 4:
+
+1. Install the required dependencies:
+
+pip install -r requirements.txt
+
+2. Run the application:
+
+python -m uvicorn week4.main:app --reload --port 8001
+
+3. Open the application in your browser:
+
+http://127.0.0.1:8001
+
+GitHub: "Week 4 - Full-Stack Web Application" (week4/)
+
+
 Individual Contribution:
 
 The Week 4 frontend and backend integration were implemented individually, including page development, form handling, issue management, search, filtering, validation, and testing. 
