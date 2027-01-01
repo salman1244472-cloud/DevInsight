@@ -7,3 +7,5 @@ python-multipart
 pandas
 scikit-learn
 joblib
+python-dotenv
+argon2-cffi
